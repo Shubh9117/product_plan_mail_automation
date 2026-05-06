@@ -1,0 +1,9 @@
+__pycache__/
+build/
+dist/
+
+service_account.json
+
+email_logs.txt
+
+*.pyc
